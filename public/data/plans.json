@@ -1,0 +1,30 @@
+[
+  {
+    "id": 1,
+    "name": "Basic",
+    "durationMonths": 1,
+    "tagline": "Train at your own pace",
+    "perks": ["Gym floor & cardio zone", "Locker room access", "Mobile check-in"]
+  },
+  {
+    "id": 2,
+    "name": "Standard",
+    "durationMonths": 3,
+    "tagline": "Most popular for regulars",
+    "perks": ["Everything in Basic", "All group classes", "One guest pass each month"]
+  },
+  {
+    "id": 3,
+    "name": "Premium",
+    "durationMonths": 12,
+    "tagline": "The complete experience",
+    "perks": ["Everything in Standard", "Personal training sessions", "Sauna & spa access"]
+  },
+  {
+    "id": 4,
+    "name": "Student",
+    "durationMonths": 1,
+    "tagline": "Off-peak plan for students",
+    "perks": ["Off-peak gym access", "Student community events", "Valid student ID required"]
+  }
+]

@@ -1,0 +1,64 @@
+@import "tailwindcss";
+
+/* ============================================================
+   Gym Membership System — global theme
+   Palette is restricted to black, white, shades of gray and
+   claret red. Claret is used for highlights / critical / danger.
+   Every colour is a global variable exposed through @theme.
+   ============================================================ */
+@theme {
+  /* Reset Tailwind's default colour palette so only the
+     approved colours below can be used anywhere in the app. */
+  --color-*: initial;
+
+  --color-white: #ffffff;
+  --color-black: #000000;
+
+  /* Neutral gray ramp */
+  --color-gray-50:  #fafafa;
+  --color-gray-100: #f4f4f5;
+  --color-gray-200: #e4e4e7;
+  --color-gray-300: #d4d4d8;
+  --color-gray-400: #a1a1aa;
+  --color-gray-500: #71717a;
+  --color-gray-600: #52525b;
+  --color-gray-700: #3f3f46;
+  --color-gray-800: #27272a;
+  --color-gray-900: #18181b;
+
+  /* Semantic neutral tokens */
+  --color-canvas:  #fafafa;
+  --color-surface: #ffffff;
+  --color-line:    #e4e4e7;
+  --color-muted:   #71717a;
+  --color-ink:     #18181b;
+
+  /* Claret — accent / highlight / critical / danger */
+  --color-claret:      #7c1733;
+  --color-claret-dark: #5e1127;
+  --color-claret-soft: #f6e9ed;
+
+  --font-sans: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+}
+
+@layer base {
+  html,
+  body,
+  #root {
+    height: 100%;
+  }
+
+  body {
+    background-color: var(--color-canvas);
+    color: var(--color-ink);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+  }
+
+  /* Consistent claret focus ring for keyboard users */
+  :focus-visible {
+    outline: 2px solid var(--color-claret);
+    outline-offset: 2px;
+  }
+}

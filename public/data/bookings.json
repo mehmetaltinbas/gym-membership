@@ -1,0 +1,7 @@
+[
+  { "id": 1, "memberId": 1, "classId": 4, "date": "2026-05-20", "status": "Confirmed" },
+  { "id": 2, "memberId": 2, "classId": 1, "date": "2026-05-19", "status": "Confirmed" },
+  { "id": 3, "memberId": 8, "classId": 5, "date": "2026-05-19", "status": "Confirmed" },
+  { "id": 4, "memberId": 10, "classId": 6, "date": "2026-05-18", "status": "Attended" },
+  { "id": 5, "memberId": 4, "classId": 3, "date": "2026-05-17", "status": "Attended" }
+]

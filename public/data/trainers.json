@@ -1,0 +1,6 @@
+[
+  { "id": 1, "name": "Alex Carter", "specialty": "Strength & Conditioning" },
+  { "id": 2, "name": "Maria Lopez", "specialty": "Yoga & Pilates" },
+  { "id": 3, "name": "James Wright", "specialty": "HIIT & Cardio" },
+  { "id": 4, "name": "Sophia Chen", "specialty": "CrossFit" }
+]
